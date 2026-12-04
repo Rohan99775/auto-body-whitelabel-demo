@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --shop-accent: #C81E2B;
+    --shop-accent-hover: #A51621;
+    --shop-accent-soft: #FEF2F2;
+    --shop-accent-border: #FECACA;
+    --shop-accent-text: #991B1B;
+    --shop-accent-on-dark: #F87171;
+    --shop-ring: rgba(200, 30, 43, 0.28);
+    --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F8FA;
+    color: #0F172A;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+
+  .font-mono-tech {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Subtle architectural blueprint grid background */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.blueprint-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Subtle machined carbon weave accent */
+.carbon-strip {
+  background-color: #0B1120;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+/* Custom accent utility helpers powered by CSS variables for instant theme switching */
+.bg-accent {
+  background-color: var(--shop-accent);
+}
+.bg-accent:hover {
+  background-color: var(--shop-accent-hover);
+}
+.bg-accent-static {
+  background-color: var(--shop-accent);
+}
+.bg-accent-soft {
+  background-color: var(--shop-accent-soft);
+}
+.border-accent {
+  border-color: var(--shop-accent);
+}
+.border-accent-soft {
+  border-color: var(--shop-accent-border);
+}
+.text-accent {
+  color: var(--shop-accent);
+}
+.text-accent-dark {
+  color: var(--shop-accent-text);
+}
+.text-accent-on-dark {
+  color: var(--shop-accent-on-dark);
+}
+.ring-accent:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--shop-ring);
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
